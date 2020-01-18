@@ -1,0 +1,11 @@
+# Environment variables
+.env
+
+# Typescript compilation
+/build
+
+# Dependencies
+node_modules
+
+# Test output
+.nyc_output
